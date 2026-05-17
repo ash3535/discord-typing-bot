@@ -1,7 +1,8 @@
 import discord
 from discord.ext import commands
+import os
 
-TOKEN = "YOUR_NEW_BOT_TOKEN"
+TOKEN = os.getenv("TOKEN")
 
 intents = discord.Intents.default()
 intents.typing = True
